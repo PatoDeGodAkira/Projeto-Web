@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #060606; /* Cor de fundo escura, pra ficar com cara de JJK */
+  color: #ddd; /* Cor do texto padrão */
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  /* background: #fffefe; */ /* Pensei em branco, mas o preto ficou melhor */
+  background: #000000;
+  border-bottom: 1px solid #222;
+  position: sticky; /* Pra ficar no topo da página */
+  top: 0;
+  z-index: 100;
+}
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Orbitron', sans-serif; /* Fonte futurista pro logo */
+  font-size: 20px;
+  color: #b20000; /* Vermelho JJK */
+}
+.navbar .logo img {
+  width: 95px; /* Tamanho da imagem do logo, ajustar se precisar */
+  height: 45px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+.navbar ul li a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navbar ul li a:hover {
+  color: #b20000; /* Efeito de hover, mesma cor do logo */
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh; /* Altura total da tela */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* Importante pra não vazar a imagem */
+}
+.hero-carousel {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+.hero-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.2s; /* Transição suave entre as imagens */
+}
+.hero-slide.active {
+  opacity: 0.6; /* Deixar a imagem um pouco mais escura */
+}
+.hero-text {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+.hero-text h1 {
+  font-size: 90px;
+  font-family: 'Orbitron', sans-serif;
+  color: #b20000;
+}
+.hero-text p {
+  color: white;
+  font-size: 20px;
+}
+
+/* Efeitos de brilho para os nomes dos personagens */
+.gojo {
+  text-shadow: 0 0 30px #00a2ff, 0 0 40px #00a2ff, 0 0 50px #00a2ff, 0 0 60px #00a2ff, 0 0 70px #00a2ff; /* Azul pro Gojo */
+}
+
+.sukuna {
+  text-shadow: 0 0 30px #ff0000, 0 0 40px #ff0000, 0 0 50px #ff0000, 0 0 60px #ff0000, 0 0 70px #ff0000; /* Vermelho pro Sukuna */
+}
+
+/* CARROSSEL DE LIVROS */
+.carousel-section {
+  margin: 60px auto;
+  text-align: center;
+}
+.carousel-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+.carousel {
+  overflow: hidden;
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+.carousel-track {
+  display: flex; /* Pra colocar os itens um do lado do outro */
+  transition: transform 0.5s ease-in-out;
+}
+.carousel-item {
+  min-width: 280px; /* Tamanho mínimo do item */
+  margin: 0 15px;
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  box-shadow: 0 0 20px rgba(178,0,0,0.4);
+  transform: rotateY(0);
+  transition: transform 0.6s;
+}
+.carousel-item:hover {
+  transform: rotateY(15deg); /* Efeito 3D no hover */
+}
+.carousel-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+.carousel-item p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #b20000;
+}
+.carousel-buttons {
+  margin-top: 15px;
+}
+.carousel-buttons button {
+  background: transparent;
+  border: 2px solid #b20000;
+  color: #b20000;
+  padding: 10px 15px;
+  font-size: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: all 0.3s;
+}
+.carousel-buttons button:hover {
+  background: #b20000;
+  color: #fff;
+}
+
+/* TIMELINE */
+.timeline {
+  width: 80%;
+  margin: 80px auto;
+}
+.timeline-item {
+  width: 45%; /* Pra deixar espaço pra linha do tempo no meio */
+  padding: 20px;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  margin-bottom: 50px;
+  box-shadow: 0 0 15px rgba(178,0,0,0.3);
+}
+.timeline-item h3 {
+  color: #b20000;
+  margin-bottom: 10px;
+}
+.timeline-item.right {
+  margin-left: auto; /* Alinha à direita */
+}
+.timeline-item.left {
+  margin-right: auto; /* Alinha à esquerda */
+}
+
+/* IMAGE BANNERS */
+.image-banner {
+  width: 100%;
+  margin: 60px 0;
+}
+.image-banner img {
+  width: 100%;
+  display: block;
+  border-radius: 5px;
+  filter: brightness(0.8); /* Deixa a imagem mais escura pra combinar com o tema */
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0a0a0a;
+  border-top: 1px solid #222;
+  color: #777;
+}

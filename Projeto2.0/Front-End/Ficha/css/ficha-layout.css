@@ -1,0 +1,23 @@
+/*
+    ficha-layout.css - Estilos do grid principal da ficha
+*/
+
+/* --- Layout Principal (Grid da Ficha) --- */
+.sheet {
+    max-width: 1320px; 
+    margin: 26px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 20px;
+}
+
+.left {
+    display: grid;
+    gap: 14px;
+}
+
+.right {
+    display: grid;
+    gap: 14px;
+}

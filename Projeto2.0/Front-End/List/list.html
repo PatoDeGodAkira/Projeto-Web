@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>C.R.I.S – Fichas</title>
+  <link rel="stylesheet" href="../List/fichas-list.css"/>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><img src="../assets/logo.png" alt="logo"/></div>
+    <nav class="nav">
+      <a href="/inicio">Inicio</a>
+      <a class="active" href="/fichas">Fichas</a>
+      <a href="#">Maldições</a>
+      <a href="#">Biblioteca</a>
+      <a href="#">Configurações</a>
+    </nav>
+    <div class="profile"><img src="../assets/sample-avatars.png" alt=""></div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <h2>Fichas criadas: <span id="count">0</span></h2>
+      <button id="novoAgente" class="btn"><i class='bx bx-plus'></i>Novo Fenticeiro</button>
+    </div>
+
+    <div class="search">
+      <i class='bx bx-search'></i>
+      <input id="q" placeholder="Buscar"/>
+    </div>
+
+    <div class="fichas-grid" id="fichas-grid">
+    </div>
+  </main>
+
+  <script src="../List/fichas-list.js"></script>
+</body>
+</html>

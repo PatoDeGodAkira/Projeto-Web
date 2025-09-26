@@ -1,0 +1,37 @@
+/*
+    ficha-tabs.css - Estilos para as abas laterais
+*/
+
+/* Side painel (aba) */
+.side-tabs {    
+    display: flex;  
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.side-tab {
+    background: #22262f;
+    border: 1px solid #303544;
+    border-bottom: 2px solid transparent;
+    color: #cfd3dd;
+    border-radius: 10px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.side-tab.active {
+    border-bottom: 2px solid var(--primary);
+    background: #2a2f3a;
+}
+
+.side-pane {
+    display: none;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.side-pane.active {
+    display: block;
+}

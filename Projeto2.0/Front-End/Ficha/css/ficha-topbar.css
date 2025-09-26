@@ -1,0 +1,45 @@
+/*
+    ficha-topbar.css - Estilos pra barra superior
+*/
+
+/* --- Topbar --- */
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--line); /* Troquei pra var pra ficar padrao */
+    background: var(--panel2);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo img {
+    height: 28px;
+}
+
+.nav a {
+    color: #c9ced6;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 12px 6px;
+    position: relative;
+}
+
+.nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: linear-gradient(90deg, #d32f2f, #ef5350);
+}
+
+.actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}

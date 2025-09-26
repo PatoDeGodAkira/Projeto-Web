@@ -1,0 +1,115 @@
+/*
+    ficha-bars.css - Estilos pra barras de vida, sanidade e energia
+*/
+
+/* Seção de Level, Barras e Defesa */
+.level-line {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.level-line .grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.level-line input {
+    width: 100%;
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: #fff;
+    padding: 8px 10px;
+    margin-top: 4px;
+}
+
+/* Barras */
+.bars {
+    display: grid;
+    gap: 10px;
+}
+
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1d24;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+
+.bar.red {
+    background: linear-gradient(90deg, rgba(183, 28, 28, 0.25), transparent);
+}
+
+.bar.purple {
+    background: linear-gradient(90deg, rgba(124, 58, 237, 0.25), transparent);
+}
+
+.bar.orange {
+    background: linear-gradient(90deg, rgba(255, 122, 24, 0.25), transparent);
+}
+
+.bar.teal {
+    background: linear-gradient(90deg, rgba(26, 188, 156, 0.25), transparent);
+}
+
+.bar span {
+    font-size: 11px;
+    color: #cdd2db;
+}
+
+.bar .pair {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bar input {
+    width: 68px;
+    background: var(--panel2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: #fff;
+    padding: 6px 8px;
+}
+
+/* Estilo para o botão de rolagem de vida */
+.roll-hp-btn {
+    margin-left: auto;
+    margin-top: 8px;
+}
+
+/* Estilo para os seletores de atributo de energia amaldiçoada */
+.radio-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.radio-group input[type="radio"] {
+    display: none;
+}
+
+.radio-group label {
+    cursor: pointer;
+    padding: 4px 8px;
+    background-color: #22262f;
+    border: 1px solid #303544;
+    border-radius: 8px;
+    font-size: 11px;
+    color: #cfd3dd;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.radio-group input[type="radio"]:checked + label {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}

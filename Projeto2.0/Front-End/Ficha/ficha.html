@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Ficha – C.R.I.S style</title>
+        <link rel="stylesheet" href="css/ficha-base.css">
+    <link rel="stylesheet" href="css/ficha-topbar.css">
+    <link rel="stylesheet" href="css/ficha-layout.css">
+    <link rel="stylesheet" href="css/ficha-idcard.css">
+    <link rel="stylesheet" href="css/ficha-attrs.css">
+    <link rel="stylesheet" href="css/ficha-bars.css">
+    <link rel="stylesheet" href="css/ficha-defesa.css">
+    <link rel="stylesheet" href="css/ficha-tabs.css">
+    <link rel="stylesheet" href="css/ficha-components.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo"><img src="../assets/logo.png" alt="logo"/></div>
+  <nav class="nav">
+    <a href="/inicio">Início</a>
+    <a href="/ficha" class="active">Fichas</a>
+    <a href="#">Maldições</a>
+    <a href="#">Biblioteca</a>
+    <a href="#">Configurações</a>
+  </nav>
+  <div class="actions">
+    <button class="btn ghost">Personalização</button>
+    <button class="icon"><i class='bx bx-share-alt'></i></button>
+    <button class="icon"><i class='bx bx-cog'></i></button>
+    <img class="avatar" src="../assets/sample-avatars.png" alt="">
+  </div>
+</header>
+
+<main class="sheet">
+    <aside class="left">
+        <div class="id-card">
+      <div class="portrait-wrap">
+        <label for="portraitInput" class="portrait-container">
+    <div class="portrait-inner">
+        <img src="../assets/sample-avatars.png" alt="Portrait Padrão" class="portrait-image">
+    </div>
+</label>
+<input type="file" id="fichaImage" accept="image/*" style="display: none;">
+      </div>
+
+      <div class="id-fields">
+                <label>PERSONAGEM</label>
+        <input id="nomePersonagem" placeholder="Digite o nome do personagem">
+
+        <label>JOGADOR</label>
+        <input id="nomeJogador" placeholder="Seu nome / nick">
+
+        <div class="grid2">
+          <div>
+            <label>ORIGEM</label>
+            <select id="origem">
+              <option value="">— selecione —</option>
+              <option>Inato</option>
+              <option>Herdado</option>
+              <option>Derivado</option>
+              <option>Restringido</option>
+              <option>Feto Amaldiçoado Híbrido</option>
+              <option>Sem Técnica</option>
+              <option>Corpo Amaldiçoado Mutante</option>
+              <option>Outro…</option>
+            </select>
+          </div>
+                    <div id="origemOutroWrap" class="hidden">
+            <label>Qual origem?</label>
+            <input id="origemOutro" placeholder="Descreva a origem">
+          </div>
+        </div>
+
+                <div id="herdadoWrap" class="hidden">
+          <div class="grid2">
+            <div>
+              <label>HERDADO — CLÃ</label>
+              <select id="origemHerdado">
+                <option value="">— selecione —</option>
+                <option>Clã Gojo</option>
+                <option>Clã Inumaki</option>
+                <option>Clã Kamo</option>
+                <option>Clã Zenin</option>
+                <option>Outro…</option>
+              </select>
+            </div>
+            <div id="herdadoOutroWrap" class="hidden">
+              <label>Qual clã?</label>
+              <input id="herdadoOutro" placeholder="Informe o clã">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div>
+            <label>CLASSE</label>
+            <select id="classe">
+              <option value="">— selecione —</option>
+              <option>Lutador</option>
+              <option>Especialista em Combate</option>
+              <option>Especialista em Tecnica</option>
+              <option>Controlador</option>
+              <option>Suporte</option>
+              <option>Restringido</option>
+            </select>
+          </div>
+          <div>
+            <label>MULTICLASSE</label>
+            <select id="multiclasse">
+              <option value="">— nenhuma —</option>
+              <option>Lutador</option>
+              <option>Especialista em Combate</option>
+              <option>Especialista em Tecnica</option>
+              <option>Controlador</option>
+              <option>Suporte</option>
+              <option>Restringido</option>
+            </select>
+          </div>
+        </div>
+        <small class="muted" id="classeHint"></small>
+      </div>
+    </div>
+
+
+    <div class="attr-wheel">
+      <div class="ring">
+        <div class="orb orb-top">
+          <span id="modFOR">+0</span><small>FOR</small>
+          <input type="number" id="attrFOR" value="10" min="1">
+        </div>
+        <div class="orb orb-left">
+          <span id="modDES">+0</span><small>DES</small>
+          <input type="number" id="attrDES" value="10" min="1">
+        </div>
+        <div class="orb orb-right">
+          <span id="modCOST">+0</span><small>COST</small>
+          <input type="number" id="attrCOST" value="10" min="1">
+        </div>
+        <div class="orb orb-bl">
+          <span id="modINT">+0</span><small>INT</small>
+          <input type="number" id="attrINT" value="10" min="1">
+        </div>
+        <div class="orb orb-br">
+          <span id="modPRE">+0</span><small>PRE</small>
+          <input type="number" id="attrPRE" value="10" min="1">
+        </div>
+      </div>
+      <img class="banner" src="../assets" alt="">
+    </div>
+
+        <div class="level-line">
+      <div class="grid3">
+        <div>
+          <label>LEVEL</label>
+          <input type="number" id="level" min="0" max="20" value="1">
+        </div>
+        <div>
+          <label>Movimento (m)</label>
+          <input type="number" id="moveM" min="0" step="0.5" value="9">
+        </div>
+        <div>
+          <label>Quadrados (q)</label>
+          <input type="number" id="moveQ" min="0" value="6">
+        </div>
+      </div>
+      <small class="muted">q = ⌊ metros / 1,5 ⌋ (auto)</small>
+    </div>
+
+        <div class="bars">
+      <div class="bar red">
+        <span>VIDA</span>
+        <div class="pair">
+          <input type="number" id="vidaAtual" value="13"><b>/</b>
+          <input type="number" id="vidaMax" value="13">
+        </div>
+        <button class="btn small roll-hp-btn"><i class='bx bx-dice-6'></i> Rolagem de Vida</button>
+      </div>
+      <div class="bar purple">
+        <span>SANIDADE</span>
+        <div class="pair">
+          <input type="number" id="sanAtual" value="100"><b>/</b>
+          <input type="number" id="sanMax" value="100">
+        </div>
+      </div>
+      <div class="bar orange">
+        <span>ENERGIA AMALDIÇOADA</span>
+        <div class="pair">
+          <input type="number" id="eneAtual" value="0"><b>/</b>
+          <input type="number" id="eneMax" value="0">
+        </div>
+        <div class="radio-group int-pre-radio-group">
+                    <input type="radio" id="intRadio" name="energia_attr" value="int">
+          <label for="intRadio">INT</label>
+          <input type="radio" id="preRadio" name="energia_attr" value="pre">
+          <label for="preRadio">PRE</label>
+        </div>
+      </div>
+      <div class="bar teal">
+        <span>OUTRA ESTATÍSTICA</span>
+        <div class="pair">
+          <input type="text" id="extraNome" placeholder="nome">
+          <input type="number" id="extraValor" value="0">
+        </div>
+      </div>
+    </div>
+
+        <div class="defesa">
+      <div class="shield">
+        <b id="caTotal">11</b>
+        <small>CA</small>
+      </div>
+      <div class="def-meta">
+        <div class="grid3">
+          <div><small>Base</small><b>10</b></div>
+          <div><small>+ DES</small><b id="caDes">0</b></div>
+          <div>
+            <label class="tiny">+ Outros</label>
+            <input type="number" id="caOutros" value="1">
+          </div>
+        </div>
+        <small class="muted">CA = 10 + mod DES + outros (auto)</small>
+      </div>
+    </div>
+
+        <div class="tags">
+      <div>
+        <small>PROTEÇÕES</small>
+        <textarea id="protecao" rows="2" placeholder="Digite aqui…"></textarea>
+      </div>
+      <div>
+        <small>RESISTÊNCIAS</small>
+        <textarea id="resistencias" rows="2" placeholder="Digite aqui…"></textarea>
+        </div>
+        <div>
+          <small>PROFICIÊNCIAS</small>
+          <textarea id="proficiencias" rows="2" placeholder="Digite aqui…"></textarea>
+        </div>
+      </div>
+
+        <button class="btn save" id="btnSalvar"><i class='bx bx-save'></i> Salvar Ficha</button>
+  </aside>
+
+
+  <section class="right">
+        <div class="side-tabs">
+      <button class="side-tab active" data-pane="combate">COMBATE</button>
+      <button class="side-tab" data-pane="habilidades">HABILIDADES</button>
+      <button class="side-tab" data-pane="feiticos">FEITIÇOS</button>
+      <button class="side-tab" data-pane="inventario">INVENTÁRIO</button>
+      <button class="side-tab" data-pane="descricao">DESCRIÇÃO</button>
+    </div>
+
+        <div class="side-pane active" id="pane-combate">
+            <div class="roller">
+        <input id="diceExpr" placeholder="xDy (ex: 2d6)" value="1d20">
+        <div class="roller-modes">
+          <label><input type="radio" name="rollMode" value="best" checked> pegar o melhor</label>
+          <label><input type="radio" name="rollMode" value="sum"> somar resultados</label>
+        </div>
+        <button class="btn small" id="btnRoll"><i class='bx bx-dice-6'></i> Rolar</button>
+        <button class="btn small ghost" id="btnNovoAtk"><i class='bx bx-target-lock'></i> Novo Ataque</button>
+      </div>
+            <div class="attacks" id="attacksList">
+        <div class="placeholder">Você ainda não possui ataques</div>
+      </div>
+    </div>
+
+    <div class="side-pane" id="pane-habilidades">
+            <div class="placeholder">Sem habilidades</div>
+    </div>
+
+    <div class="side-pane" id="pane-feiticos">
+      <div class="placeholder">Sem feitiços</div>
+    </div>
+
+    <div class="side-pane" id="pane-inventario">
+      <div class="placeholder">Sem itens</div>
+      </div>
+
+    <div class="side-pane" id="pane-descricao">
+      <textarea id="descricaoTxt" rows="10" placeholder="Descrição do personagem…"></textarea>
+    </div>
+
+        <div class="pericias">
+      <h3>Perícias</h3>
+      <div class="pericia-controls">
+        <label>Nível atual: <input type="number" id="nivelPericia" min="0" max="20" value="1"></label>
+        <label>Metade do nível: <input type="number" id="halfLevel" value="0" disabled></label>
+        <label>Bônus de treino: <input type="number" id="trainBonus" value="2" disabled></label>
+        <label>Rolagem (qtd d20): <input type="number" id="diceCountPericia" value="1" min="1"></label>
+      </div>
+      <table>
+  <thead>
+    <tr>
+      <th>PERÍCIA</th><th>ATR</th><th>Total</th><th>Treino</th><th>Outros</th><th>Rolar</th>
+    </tr>
+  </thead>
+  <tbody id="tblPericias">
+      </tbody>
+</table>
+
+    </div>
+  </section>
+</main>
+
+<div id="toast"></div>
+
+<div id="kokusenOverlay" class="overlay hidden">
+  <div class="black"></div>
+  <div class="gif-wrap">
+    <img src="../assets/gif_kokusen.webp" alt="kokusen">
+    <div class="crit-label">VOCÊ TIROU 20!</div>
+  </div>
+</div>
+
+<script type="module" src="js/ficha.js"></script>
+</body>
+</html>

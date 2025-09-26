@@ -1,0 +1,74 @@
+/*
+    ficha-base.css - Estilos globais e variáveis
+    Focamos aqui nas cores, fontes e reset de estilos.
+*/
+
+/* --- Variaveis de Cores --- */
+:root {
+    --bg: #0d0e10;
+    --panel: #15171c;
+    --panel2: #0f1115;
+    --line: #252a33;
+    --text: #e9eef5;
+    --muted: #9aa0a6;
+    --primary: #b71c1c;
+    --orange: #ff7a18;
+    --teal: #1abc9c;
+}
+
+/* --- Base / Estilos Globais --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 13px/1.35 Inter, system-ui, Segoe UI, Roboto;
+}
+
+/* A gnt tem que padronizar os botões, vou colocar as classes principais aqui */
+.btn {
+    background: var(--primary); /* Troquei pra var */
+    border: 0;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none; 
+}
+
+.btn.ghost {
+    background: transparent;
+    border: 1px solid #3a3f49;
+    color: #e9eef5;
+}
+
+.btn.small {
+    padding: 6px 10px;
+}
+
+.icon {
+    background: #22262f;
+    border: 1px solid #303544;
+    color: #cdd2db;
+    border-radius: 10px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.avatar {
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.muted {
+    color: var(--muted);
+}
